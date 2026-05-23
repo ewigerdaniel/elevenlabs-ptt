@@ -22,7 +22,7 @@ Tested on **Linux Mint 21.3 Cinnamon (X11)**. Should work on any X11 desktop wit
 ## Quickstart
 
 ```bash
-git clone https://github.com/REPO_PLACEHOLDER/elevenlabs-ptt
+git clone https://github.com/ewigerdaniel/elevenlabs-ptt
 cd elevenlabs-ptt
 ./install.sh
 $EDITOR ~/.config/elevenlabs-stt/config.ini   # paste your API key

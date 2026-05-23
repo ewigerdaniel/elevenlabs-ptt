@@ -6,7 +6,7 @@ Hold the configured hotkey to record from the default microphone.
 Release to send the audio to ElevenLabs Scribe and type the transcript
 into the currently focused window via xdotool.
 
-Project: https://github.com/REPO_PLACEHOLDER/elevenlabs-ptt
+Project: https://github.com/ewigerdaniel/elevenlabs-ptt
 License: MIT
 """
 from __future__ import annotations
