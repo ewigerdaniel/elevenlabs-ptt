@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Local user config — never commit your API key
+config.ini
+*.local.ini
+
+# Editor / OS junk
+.idea/
+.vscode/
+*.swp
+.DS_Store

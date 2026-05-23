@@ -1,0 +1,16 @@
+[Unit]
+Description=ElevenLabs Push-to-Talk Speech-to-Text
+After=graphical-session.target sound.target
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/elevenlabs-ptt
+Restart=on-failure
+RestartSec=3
+# pynput needs X11 access — adjust if your display manager uses a different display
+Environment=DISPLAY=:0
+Environment=XAUTHORITY=%h/.Xauthority
+
+[Install]
+WantedBy=graphical-session.target
