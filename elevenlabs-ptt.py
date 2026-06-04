@@ -39,6 +39,8 @@ LOG = logging.getLogger("elevenlabs-ptt")
 
 
 def notify(summary: str, body: str = "", urgency: str = "normal") -> None:
+    if urgency != "critical":
+        return
     if not shutil.which("notify-send"):
         return
     try:
